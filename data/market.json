@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 05:40:07",
+  "updated_at": "2026-12-05 11:06:44",
   "strategy_version": "4.0-valuation-first",
   "theory": {
     "core": "估值决定长期行动，定期不定额决定低估区内投入强度",
@@ -39,7 +39,7 @@
     }
   },
   "macro": {
-    "updated_at": "2026-12-05 05:39:40",
+    "updated_at": "2026-12-05 11:06:16",
     "vix": {
       "name": "Cboe VIX",
       "symbol": "^VIX",
@@ -55,13 +55,13 @@
     "vxn": {
       "name": "Cboe Nasdaq-100 Volatility Index",
       "symbol": "^VXN",
-      "date": "2026-12-03",
-      "value": 26.46,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "percentile_5y": 70.3,
-      "state": "偏高波动",
-      "sentiment_score": 40,
+      "date": "2026-12-04",
+      "value": 30.33,
+      "change": 3.87,
+      "change_pct": 14.63,
+      "percentile_5y": 85.0,
+      "state": "高波动",
+      "sentiment_score": 25,
       "source": "Yahoo Finance / Cboe index"
     },
     "us10y": {
@@ -7432,20 +7432,20 @@
       "valuation_note": "核心长期决策以估值为主；价格位置、情绪、技术和短期历史情境均为辅助观察。",
       "sentiment": {
         "label": "科技股风险情绪",
-        "score": 40,
-        "state": "平稳",
+        "score": 25,
+        "state": "偏谨慎",
         "confidence": "较高",
         "method": "VXN",
         "primary_indicator": {
           "name": "VXN",
-          "value": 26.46,
+          "value": 30.33,
           "unit": "",
-          "state": "偏高波动",
-          "percentile_5y": 70.3
+          "state": "高波动",
+          "percentile_5y": 85.0
         },
         "components": [
-          "VXN 当前为 26.46",
-          "5年历史分位约 70.3%"
+          "VXN 当前为 30.33",
+          "5年历史分位约 85.0%"
         ],
         "summary": "该指标反映风险偏好与波动预期，只用于描述市场环境，不参与估值或定投金额。",
         "note": "美国10年期国债已从情绪模型中移出，归入利率与估值环境。"
