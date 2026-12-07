@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 11:06:44",
+  "updated_at": "2026-12-07 17:27:04",
   "strategy_version": "4.0-valuation-first",
   "theory": {
     "core": "估值决定长期行动，定期不定额决定低估区内投入强度",
@@ -39,15 +39,15 @@
     }
   },
   "macro": {
-    "updated_at": "2026-12-05 11:06:16",
+    "updated_at": "2026-12-07 17:26:37",
     "vix": {
       "name": "Cboe VIX",
       "symbol": "^VIX",
-      "date": "2026-12-04",
-      "value": 21.67,
-      "change": 3.21,
-      "change_pct": 17.39,
-      "percentile_5y": 74.6,
+      "date": "2026-12-07",
+      "value": 21.86,
+      "change": 0.19,
+      "change_pct": 0.88,
+      "percentile_5y": 75.4,
       "state": "偏高波动",
       "sentiment_score": 40,
       "source": "Yahoo Finance / Cboe index"
@@ -79,32 +79,32 @@
       "name": "上证50",
       "symbol": "000016.SH",
       "source": "Tencent",
-      "date": "2026-12-04",
-      "close": 2822.7,
-      "previous_close": 2832.44,
-      "change": -9.74,
-      "change_pct": -0.34,
-      "ma5": 2837.36,
-      "ma20": 2789.86,
-      "ma60": 2808.1,
-      "ma200": 2900.29,
-      "boll_upper": 2854.42,
-      "boll_mid": 2789.86,
-      "boll_lower": 2725.31,
-      "rsi14": 56.42,
-      "macd_dif": 11.87,
-      "macd_dea": 3.85,
-      "macd_hist": 16.04,
+      "date": "2026-12-07",
+      "close": 2822.08,
+      "previous_close": 2822.7,
+      "change": -0.62,
+      "change_pct": -0.02,
+      "ma5": 2831.59,
+      "ma20": 2791.51,
+      "ma60": 2806.4,
+      "ma200": 2899.11,
+      "boll_upper": 2857.57,
+      "boll_mid": 2791.51,
+      "boll_lower": 2725.45,
+      "rsi14": 56.23,
+      "macd_dif": 11.94,
+      "macd_dea": 5.47,
+      "macd_hist": 12.94,
       "high20": 2859.78,
       "low20": 2709.06,
       "high52w": 3177.74,
       "low52w": 2676.64,
-      "drawdown_52w_pct": -11.17,
-      "dev_ma200_pct": -2.68,
-      "return20_pct": 1.27,
-      "return60_pct": -3.32,
+      "drawdown_52w_pct": -11.19,
+      "dev_ma200_pct": -2.66,
+      "return20_pct": 1.18,
+      "return60_pct": -3.48,
       "volatility20": 12.13,
-      "volatility_percentile_3y": 48.8,
+      "volatility_percentile_3y": 48.9,
       "price_position": {
         "score": 55,
         "state": "价格中性",
@@ -139,41 +139,27 @@
       "scenario_probability": {
         "horizon_days": 20,
         "sample_size": 120,
-        "effective_sample_size": 119.7,
+        "effective_sample_size": 119.8,
         "method": "历史相似状态加权频率",
         "confidence": "较高",
-        "average_distance": 0.353,
+        "average_distance": 0.324,
         "direction_threshold_pct": 3.0,
-        "up_pct": 12,
-        "sideways_pct": 54,
-        "down_pct": 34,
+        "up_pct": 9,
+        "sideways_pct": 61,
+        "down_pct": 30,
         "path_label": "震荡偏弱",
-        "average_return_pct": -1.08,
-        "median_return_pct": -1.21,
+        "average_return_pct": -1.03,
+        "median_return_pct": -0.97,
         "events": {
-          "above_ma20_pct": 91,
-          "above_ma60_pct": 86,
-          "break_low20_pct": 40,
-          "break_high20_pct": 62
+          "above_ma20_pct": 92,
+          "above_ma60_pct": 83,
+          "break_low20_pct": 42,
+          "break_high20_pct": 57
         },
         "strategy_role": "observation_only",
         "note": "该模块不参与估值、定投金额或卖出判断。"
       },
       "history": [
-        {
-          "date": "2025-11-21",
-          "open": 2989.87,
-          "high": 2998.81,
-          "low": 2953.46,
-          "close": 2955.85,
-          "ma5": 2999.92,
-          "ma20": 3030.3,
-          "ma60": 2986.62,
-          "ma200": 2785.59,
-          "boll_upper": 3084.74,
-          "boll_mid": 3030.3,
-          "boll_lower": 2975.86
-        },
         {
           "date": "2025-11-24",
           "open": 2967.16,
@@ -237,11 +223,11 @@
           "low": 2954.71,
           "close": 2969.62,
           "ma5": 2966.49,
-          "ma20": 3009.87,
+          "ma20": 3009.86,
           "ma60": 2987.7,
           "ma200": 2795.39,
           "boll_upper": 3078.45,
-          "boll_mid": 3009.87,
+          "boll_mid": 3009.86,
           "boll_lower": 2941.28
         },
         {
@@ -1105,11 +1091,11 @@
           "low": 2970.58,
           "close": 2992.7,
           "ma5": 3003.22,
-          "ma20": 3041.44,
+          "ma20": 3041.45,
           "ma60": 3045.71,
           "ma200": 2914.9,
           "boll_upper": 3106.86,
-          "boll_mid": 3041.44,
+          "boll_mid": 3041.45,
           "boll_lower": 2976.03
         },
         {
@@ -3687,6 +3673,20 @@
           "boll_upper": 2854.42,
           "boll_mid": 2789.86,
           "boll_lower": 2725.31
+        },
+        {
+          "date": "2026-12-07",
+          "open": 2823.28,
+          "high": 2826.24,
+          "low": 2808.22,
+          "close": 2822.08,
+          "ma5": 2831.59,
+          "ma20": 2791.51,
+          "ma60": 2806.4,
+          "ma200": 2899.11,
+          "boll_upper": 2857.57,
+          "boll_mid": 2791.51,
+          "boll_lower": 2725.45
         }
       ],
       "valuation": {
@@ -11137,14 +11137,14 @@
         "method": "VIX",
         "primary_indicator": {
           "name": "VIX",
-          "value": 21.67,
+          "value": 21.86,
           "unit": "",
           "state": "偏高波动",
-          "percentile_5y": 74.6
+          "percentile_5y": 75.4
         },
         "components": [
-          "VIX 当前为 21.67",
-          "5年历史分位约 74.6%"
+          "VIX 当前为 21.86",
+          "5年历史分位约 75.4%"
         ],
         "summary": "该指标反映风险偏好与波动预期，只用于描述市场环境，不参与估值或定投金额。",
         "note": "美国10年期国债已从情绪模型中移出，归入利率与估值环境。"
