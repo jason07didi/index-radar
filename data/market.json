@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 10:46:48",
+  "updated_at": "2026-12-08 21:56:54",
   "strategy_version": "4.0-valuation-first",
   "theory": {
     "core": "估值决定长期行动，定期不定额决定低估区内投入强度",
@@ -39,15 +39,15 @@
     }
   },
   "macro": {
-    "updated_at": "2026-12-08 10:46:19",
+    "updated_at": "2026-12-08 21:56:24",
     "vix": {
       "name": "Cboe VIX",
       "symbol": "^VIX",
-      "date": "2026-12-07",
-      "value": 23.26,
-      "change": 1.59,
-      "change_pct": 7.34,
-      "percentile_5y": 80.4,
+      "date": "2026-12-08",
+      "value": 22.51,
+      "change": -0.75,
+      "change_pct": -3.22,
+      "percentile_5y": 78.0,
       "state": "偏高波动",
       "sentiment_score": 40,
       "source": "Yahoo Finance / Cboe index"
@@ -80,31 +80,31 @@
       "symbol": "000016.SH",
       "source": "Tencent",
       "date": "2026-12-08",
-      "close": 2812.78,
+      "close": 2820.38,
       "previous_close": 2822.08,
-      "change": -9.3,
-      "change_pct": -0.33,
-      "ma5": 2825.8,
-      "ma20": 2793.5,
-      "ma60": 2804.75,
-      "ma200": 2897.98,
-      "boll_upper": 2859.6,
-      "boll_mid": 2793.5,
-      "boll_lower": 2727.39,
-      "rsi14": 53.44,
-      "macd_dif": 11.12,
-      "macd_dea": 6.6,
-      "macd_hist": 9.03,
+      "change": -1.7,
+      "change_pct": -0.06,
+      "ma5": 2827.32,
+      "ma20": 2793.88,
+      "ma60": 2804.88,
+      "ma200": 2898.02,
+      "boll_upper": 2860.51,
+      "boll_mid": 2793.88,
+      "boll_lower": 2727.25,
+      "rsi14": 55.7,
+      "macd_dif": 11.72,
+      "macd_dea": 6.72,
+      "macd_hist": 10.0,
       "high20": 2859.78,
       "low20": 2709.06,
       "high52w": 3177.74,
       "low52w": 2676.64,
-      "drawdown_52w_pct": -11.48,
-      "dev_ma200_pct": -2.94,
-      "return20_pct": 1.44,
-      "return60_pct": -3.4,
-      "volatility20": 12.0,
-      "volatility_percentile_3y": 46.6,
+      "drawdown_52w_pct": -11.25,
+      "dev_ma200_pct": -2.68,
+      "return20_pct": 1.71,
+      "return60_pct": -3.14,
+      "volatility20": 11.92,
+      "volatility_percentile_3y": 45.1,
       "price_position": {
         "score": 55,
         "state": "价格中性",
@@ -142,19 +142,19 @@
         "effective_sample_size": 119.8,
         "method": "历史相似状态加权频率",
         "confidence": "较高",
-        "average_distance": 0.298,
+        "average_distance": 0.312,
         "direction_threshold_pct": 3.0,
-        "up_pct": 11,
-        "sideways_pct": 59,
-        "down_pct": 30,
+        "up_pct": 16,
+        "sideways_pct": 55,
+        "down_pct": 29,
         "path_label": "震荡偏弱",
-        "average_return_pct": -0.79,
-        "median_return_pct": -0.97,
+        "average_return_pct": -0.56,
+        "median_return_pct": -0.81,
         "events": {
-          "above_ma20_pct": 88,
-          "above_ma60_pct": 80,
-          "break_low20_pct": 47,
-          "break_high20_pct": 54
+          "above_ma20_pct": 94,
+          "above_ma60_pct": 86,
+          "break_low20_pct": 41,
+          "break_high20_pct": 58
         },
         "strategy_role": "observation_only",
         "note": "该模块不参与估值、定投金额或卖出判断。"
@@ -209,11 +209,11 @@
           "low": 2954.71,
           "close": 2969.62,
           "ma5": 2966.49,
-          "ma20": 3009.86,
+          "ma20": 3009.87,
           "ma60": 2987.7,
           "ma200": 2795.39,
           "boll_upper": 3078.45,
-          "boll_mid": 3009.86,
+          "boll_mid": 3009.87,
           "boll_lower": 2941.28
         },
         {
@@ -1077,11 +1077,11 @@
           "low": 2970.58,
           "close": 2992.7,
           "ma5": 3003.22,
-          "ma20": 3041.45,
+          "ma20": 3041.44,
           "ma60": 3045.71,
           "ma200": 2914.9,
           "boll_upper": 3106.86,
-          "boll_mid": 3041.45,
+          "boll_mid": 3041.44,
           "boll_lower": 2976.03
         },
         {
@@ -3677,16 +3677,16 @@
         {
           "date": "2026-12-08",
           "open": 2822.2,
-          "high": 2822.2,
+          "high": 2830.24,
           "low": 2802.36,
-          "close": 2812.78,
-          "ma5": 2825.8,
-          "ma20": 2793.5,
-          "ma60": 2804.75,
-          "ma200": 2897.98,
-          "boll_upper": 2859.6,
-          "boll_mid": 2793.5,
-          "boll_lower": 2727.39
+          "close": 2820.38,
+          "ma5": 2827.32,
+          "ma20": 2793.88,
+          "ma60": 2804.88,
+          "ma200": 2898.02,
+          "boll_upper": 2860.51,
+          "boll_mid": 2793.88,
+          "boll_lower": 2727.25
         }
       ],
       "valuation": {
@@ -3697,9 +3697,9 @@
         "core_decision_enabled": false,
         "confidence": "较低",
         "pe_reliability": "正常",
-        "pe": 11.55,
+        "pe": 11.58,
         "pe_percentile_10y": 0.0,
-        "earnings_yield_pct": 8.66,
+        "earnings_yield_pct": 8.64,
         "dividend_yield_pct": null,
         "risk_free_yield_pct": null,
         "earnings_yield_to_bond": null,
@@ -3724,9 +3724,9 @@
         "source_quality": "official",
         "proxy_pe": null,
         "reasons": [
-          "当前可比口径PE约为 11.55",
+          "当前可比口径PE约为 11.58",
           "当前PE位于近10年/可用历史约 0.0% 分位",
-          "对应盈利收益率约 8.66%"
+          "对应盈利收益率约 8.64%"
         ],
         "notes": [
           "SSE官方月报PE基于上一年度年报并剔除亏损公司，不等同于严格PE-TTM。",
@@ -3756,9 +3756,9 @@
       "allocation_state": "明显低估",
       "allocation_action_label": "增强定投",
       "allocation_reasons": [
-        "当前可比口径PE约为 11.55",
+        "当前可比口径PE约为 11.58",
         "当前PE位于近10年/可用历史约 0.0% 分位",
-        "对应盈利收益率约 8.66%"
+        "对应盈利收益率约 8.64%"
       ],
       "strategy_basis": {
         "core": "valuation",
@@ -11137,14 +11137,14 @@
         "method": "VIX",
         "primary_indicator": {
           "name": "VIX",
-          "value": 23.26,
+          "value": 22.51,
           "unit": "",
           "state": "偏高波动",
-          "percentile_5y": 80.4
+          "percentile_5y": 78.0
         },
         "components": [
-          "VIX 当前为 23.26",
-          "5年历史分位约 80.4%"
+          "VIX 当前为 22.51",
+          "5年历史分位约 78.0%"
         ],
         "summary": "该指标反映风险偏好与波动预期，只用于描述市场环境，不参与估值或定投金额。",
         "note": "美国10年期国债已从情绪模型中移出，归入利率与估值环境。"
