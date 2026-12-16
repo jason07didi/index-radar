@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 20:08:43",
+  "updated_at": "2026-12-16 14:20:09",
   "strategy_version": "4.0-valuation-first",
   "theory": {
     "core": "估值决定长期行动，定期不定额决定低估区内投入强度",
@@ -39,15 +39,15 @@
     }
   },
   "macro": {
-    "updated_at": "2026-12-15 20:08:14",
+    "updated_at": "2026-12-16 14:19:42",
     "vix": {
       "name": "Cboe VIX",
       "symbol": "^VIX",
-      "date": "2026-12-15",
-      "value": 24.02,
-      "change": -0.59,
-      "change_pct": -2.4,
-      "percentile_5y": 82.7,
+      "date": "2026-12-14",
+      "value": 24.61,
+      "change": 1.36,
+      "change_pct": 5.85,
+      "percentile_5y": 84.4,
       "state": "偏高波动",
       "sentiment_score": 40,
       "source": "Yahoo Finance / Cboe index"
@@ -79,31 +79,31 @@
       "name": "上证50",
       "symbol": "000016.SH",
       "source": "Tencent",
-      "date": "2026-12-15",
-      "close": 2777.92,
-      "previous_close": 2795.67,
-      "change": -17.75,
-      "change_pct": -0.63,
-      "ma5": 2803.93,
-      "ma20": 2802.48,
-      "ma60": 2797.66,
-      "ma200": 2891.26,
-      "boll_upper": 2865.26,
-      "boll_mid": 2802.48,
-      "boll_lower": 2739.71,
-      "rsi14": 42.42,
-      "macd_dif": 4.01,
-      "macd_dea": 7.47,
-      "macd_hist": -6.92,
+      "date": "2026-12-16",
+      "close": 2779.34,
+      "previous_close": 2777.92,
+      "change": 1.42,
+      "change_pct": 0.05,
+      "ma5": 2795.06,
+      "ma20": 2803.22,
+      "ma60": 2796.54,
+      "ma200": 2889.95,
+      "boll_upper": 2864.52,
+      "boll_mid": 2803.22,
+      "boll_lower": 2741.92,
+      "rsi14": 42.93,
+      "macd_dif": 1.6,
+      "macd_dea": 6.3,
+      "macd_hist": -9.38,
       "high20": 2859.78,
       "low20": 2709.06,
       "high52w": 3177.74,
       "low52w": 2676.64,
-      "drawdown_52w_pct": -12.58,
-      "dev_ma200_pct": -3.92,
-      "return20_pct": 0.35,
-      "return60_pct": -2.91,
-      "volatility20": 12.45,
+      "drawdown_52w_pct": -12.54,
+      "dev_ma200_pct": -3.83,
+      "return20_pct": 0.54,
+      "return60_pct": -2.35,
+      "volatility20": 12.44,
       "volatility_percentile_3y": 54.1,
       "price_position": {
         "score": 55,
@@ -120,15 +120,15 @@
         "state": "平衡",
         "meaning": "价格温度只描述价格位置，不参与估值结论。"
       },
-      "technical_score": 32,
-      "technical_state": "偏弱",
+      "technical_score": 22,
+      "technical_state": "弱势",
       "technical_reasons": [
         "指数位于MA20下方",
         "指数位于MA60下方",
         "MACD结构偏弱"
       ],
-      "market_score": 32,
-      "market_state": "偏弱",
+      "market_score": 22,
+      "market_state": "弱势",
       "market_reasons": [
         "指数位于MA20下方",
         "指数位于MA60下方",
@@ -137,41 +137,27 @@
       "scenario_probability": {
         "horizon_days": 20,
         "sample_size": 120,
-        "effective_sample_size": 119.9,
+        "effective_sample_size": 119.8,
         "method": "历史相似状态加权频率",
         "confidence": "较高",
-        "average_distance": 0.299,
+        "average_distance": 0.304,
         "direction_threshold_pct": 3.0,
         "up_pct": 17,
-        "sideways_pct": 55,
-        "down_pct": 28,
+        "sideways_pct": 58,
+        "down_pct": 25,
         "path_label": "震荡偏弱",
-        "average_return_pct": -0.35,
-        "median_return_pct": -0.98,
+        "average_return_pct": -0.23,
+        "median_return_pct": -0.78,
         "events": {
-          "above_ma20_pct": 66,
+          "above_ma20_pct": 62,
           "above_ma60_pct": 63,
           "break_low20_pct": 71,
-          "break_high20_pct": 23
+          "break_high20_pct": 24
         },
         "strategy_role": "observation_only",
         "note": "该模块不参与估值、定投金额或卖出判断。"
       },
       "history": [
-        {
-          "date": "2025-12-02",
-          "open": 2992.38,
-          "high": 2994.71,
-          "low": 2970.95,
-          "close": 2978.47,
-          "ma5": 2977.17,
-          "ma20": 3007.01,
-          "ma60": 2987.94,
-          "ma200": 2799.11,
-          "boll_upper": 3077.08,
-          "boll_mid": 3007.01,
-          "boll_lower": 2936.93
-        },
         {
           "date": "2025-12-03",
           "open": 2976.11,
@@ -3685,6 +3671,20 @@
           "boll_upper": 2865.26,
           "boll_mid": 2802.48,
           "boll_lower": 2739.71
+        },
+        {
+          "date": "2026-12-16",
+          "open": 2763.37,
+          "high": 2783.32,
+          "low": 2758.82,
+          "close": 2779.34,
+          "ma5": 2795.06,
+          "ma20": 2803.22,
+          "ma60": 2796.54,
+          "ma200": 2889.95,
+          "boll_upper": 2864.52,
+          "boll_mid": 2803.22,
+          "boll_lower": 2741.92
         }
       ],
       "valuation": {
@@ -3695,9 +3695,9 @@
         "core_decision_enabled": false,
         "confidence": "较低",
         "pe_reliability": "正常",
-        "pe": 11.4,
+        "pe": 11.41,
         "pe_percentile_10y": 0.0,
-        "earnings_yield_pct": 8.77,
+        "earnings_yield_pct": 8.76,
         "dividend_yield_pct": null,
         "risk_free_yield_pct": null,
         "earnings_yield_to_bond": null,
@@ -3722,9 +3722,9 @@
         "source_quality": "official",
         "proxy_pe": null,
         "reasons": [
-          "当前可比口径PE约为 11.40",
+          "当前可比口径PE约为 11.41",
           "当前PE位于近10年/可用历史约 0.0% 分位",
-          "对应盈利收益率约 8.77%"
+          "对应盈利收益率约 8.76%"
         ],
         "notes": [
           "SSE官方月报PE基于上一年度年报并剔除亏损公司，不等同于严格PE-TTM。",
@@ -3754,9 +3754,9 @@
       "allocation_state": "明显低估",
       "allocation_action_label": "增强定投",
       "allocation_reasons": [
-        "当前可比口径PE约为 11.40",
+        "当前可比口径PE约为 11.41",
         "当前PE位于近10年/可用历史约 0.0% 分位",
-        "对应盈利收益率约 8.77%"
+        "对应盈利收益率约 8.76%"
       ],
       "strategy_basis": {
         "core": "valuation",
@@ -3833,19 +3833,19 @@
         "effective_sample_size": 118.9,
         "method": "历史相似状态加权频率",
         "confidence": "较高",
-        "average_distance": 0.618,
+        "average_distance": 0.626,
         "direction_threshold_pct": 3.0,
-        "up_pct": 51,
-        "sideways_pct": 23,
-        "down_pct": 26,
+        "up_pct": 50,
+        "sideways_pct": 27,
+        "down_pct": 23,
         "path_label": "偏强上行",
-        "average_return_pct": 2.58,
-        "median_return_pct": 3.57,
+        "average_return_pct": 2.54,
+        "median_return_pct": 3.37,
         "events": {
-          "above_ma20_pct": 78,
+          "above_ma20_pct": 79,
           "above_ma60_pct": 55,
-          "break_low20_pct": 61,
-          "break_high20_pct": 43
+          "break_low20_pct": 55,
+          "break_high20_pct": 47
         },
         "strategy_role": "observation_only",
         "note": "该模块不参与估值、定投金额或卖出判断。"
@@ -7413,7 +7413,7 @@
         },
         "source": "Trendonify Nasdaq-100 PE history; QQQ used as cross-check",
         "source_quality": "secondary",
-        "proxy_pe": 23.73,
+        "proxy_pe": 23.53,
         "reasons": [
           "当前可比口径PE约为 30.51",
           "当前PE位于近10年/可用历史约 100.0% 分位",
@@ -7529,22 +7529,22 @@
       "scenario_probability": {
         "horizon_days": 20,
         "sample_size": 120,
-        "effective_sample_size": 119.4,
+        "effective_sample_size": 119.5,
         "method": "历史相似状态加权频率",
         "confidence": "较高",
-        "average_distance": 0.469,
+        "average_distance": 0.475,
         "direction_threshold_pct": 3.0,
-        "up_pct": 45,
-        "sideways_pct": 33,
-        "down_pct": 22,
-        "path_label": "偏强上行",
-        "average_return_pct": 1.65,
-        "median_return_pct": 2.42,
+        "up_pct": 43,
+        "sideways_pct": 42,
+        "down_pct": 15,
+        "path_label": "震荡偏强",
+        "average_return_pct": 1.78,
+        "median_return_pct": 2.19,
         "events": {
           "above_ma20_pct": 67,
-          "above_ma60_pct": 55,
-          "break_low20_pct": 68,
-          "break_high20_pct": 33
+          "above_ma60_pct": 59,
+          "break_low20_pct": 64,
+          "break_high20_pct": 35
         },
         "strategy_role": "observation_only",
         "note": "该模块不参与估值、定投金额或卖出判断。"
@@ -11112,7 +11112,7 @@
         },
         "source": "Multpl / Robert Shiller dataset; SPY used as cross-check",
         "source_quality": "secondary",
-        "proxy_pe": 21.16,
+        "proxy_pe": 20.89,
         "reasons": [
           "当前可比口径PE约为 25.73",
           "当前PE位于近10年/可用历史约 62.8% 分位",
@@ -11135,14 +11135,14 @@
         "method": "VIX",
         "primary_indicator": {
           "name": "VIX",
-          "value": 24.02,
+          "value": 24.61,
           "unit": "",
           "state": "偏高波动",
-          "percentile_5y": 82.7
+          "percentile_5y": 84.4
         },
         "components": [
-          "VIX 当前为 24.02",
-          "5年历史分位约 82.7%"
+          "VIX 当前为 24.61",
+          "5年历史分位约 84.4%"
         ],
         "summary": "该指标反映风险偏好与波动预期，只用于描述市场环境，不参与估值或定投金额。",
         "note": "美国10年期国债已从情绪模型中移出，归入利率与估值环境。"
