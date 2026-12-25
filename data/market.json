@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 15:24:11",
+  "updated_at": "2026-12-25 23:00:34",
   "strategy_version": "4.0-valuation-first",
   "theory": {
     "core": "估值决定长期行动，定期不定额决定低估区内投入强度",
@@ -39,7 +39,7 @@
     }
   },
   "macro": {
-    "updated_at": "2026-12-25 15:23:43",
+    "updated_at": "2026-12-25 23:00:07",
     "vix": {
       "name": "Cboe VIX",
       "symbol": "^VIX",
@@ -140,19 +140,19 @@
         "effective_sample_size": 119.7,
         "method": "历史相似状态加权频率",
         "confidence": "较高",
-        "average_distance": 0.328,
+        "average_distance": 0.326,
         "direction_threshold_pct": 3.0,
-        "up_pct": 16,
-        "sideways_pct": 63,
-        "down_pct": 21,
+        "up_pct": 17,
+        "sideways_pct": 60,
+        "down_pct": 23,
         "path_label": "震荡整理",
-        "average_return_pct": -0.15,
-        "median_return_pct": -0.58,
+        "average_return_pct": -0.08,
+        "median_return_pct": -0.61,
         "events": {
-          "above_ma20_pct": 51,
-          "above_ma60_pct": 48,
+          "above_ma20_pct": 53,
+          "above_ma60_pct": 45,
           "break_low20_pct": 77,
-          "break_high20_pct": 16
+          "break_high20_pct": 14
         },
         "strategy_role": "observation_only",
         "note": "该模块不参与估值、定投金额或卖出判断。"
