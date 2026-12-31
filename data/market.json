@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 09:02:13",
+  "updated_at": "2026-12-31 15:57:20",
   "strategy_version": "4.0-valuation-first",
   "theory": {
     "core": "估值决定长期行动，定期不定额决定低估区内投入强度",
@@ -39,7 +39,7 @@
     }
   },
   "macro": {
-    "updated_at": "2026-12-31 09:01:44",
+    "updated_at": "2026-12-31 15:56:52",
     "vix": {
       "name": "Cboe VIX",
       "symbol": "^VIX",
@@ -79,32 +79,32 @@
       "name": "上证50",
       "symbol": "000016.SH",
       "source": "Tencent",
-      "date": "2026-12-30",
-      "close": 2794.98,
-      "previous_close": 2756.52,
-      "change": 38.46,
-      "change_pct": 1.4,
-      "ma5": 2762.27,
-      "ma20": 2787.85,
-      "ma60": 2782.17,
-      "ma200": 2877.8,
-      "boll_upper": 2842.28,
-      "boll_mid": 2787.85,
-      "boll_lower": 2733.43,
-      "rsi14": 54.54,
-      "macd_dif": -8.83,
-      "macd_dea": -7.23,
-      "macd_hist": -3.2,
+      "date": "2026-12-31",
+      "close": 2817.38,
+      "previous_close": 2794.98,
+      "change": 22.4,
+      "change_pct": 0.8,
+      "ma5": 2773.9,
+      "ma20": 2787.1,
+      "ma60": 2782.38,
+      "ma200": 2876.96,
+      "boll_upper": 2839.41,
+      "boll_mid": 2787.1,
+      "boll_lower": 2734.79,
+      "rsi14": 60.78,
+      "macd_dif": -4.63,
+      "macd_dea": -6.71,
+      "macd_hist": 4.17,
       "high20": 2850.03,
       "low20": 2740.18,
       "high52w": 3177.74,
       "low52w": 2676.64,
-      "drawdown_52w_pct": -12.05,
-      "dev_ma200_pct": -2.88,
-      "return20_pct": -1.55,
-      "return60_pct": -1.0,
-      "volatility20": 6.96,
-      "volatility_percentile_3y": 3.0,
+      "drawdown_52w_pct": -11.34,
+      "dev_ma200_pct": -2.07,
+      "return20_pct": -0.53,
+      "return60_pct": 0.44,
+      "volatility20": 7.56,
+      "volatility_percentile_3y": 5.8,
       "price_position": {
         "score": 55,
         "state": "价格中性",
@@ -120,20 +120,20 @@
         "state": "平衡",
         "meaning": "价格温度只描述价格位置，不参与估值结论。"
       },
-      "technical_score": 66,
-      "technical_state": "偏强",
+      "technical_score": 86,
+      "technical_state": "强势",
       "technical_reasons": [
         "指数位于MA20上方",
         "指数位于MA60上方",
-        "MACD结构偏弱",
+        "MACD结构偏强",
         "RSI处于偏强但未过热区间"
       ],
-      "market_score": 66,
-      "market_state": "偏强",
+      "market_score": 86,
+      "market_state": "强势",
       "market_reasons": [
         "指数位于MA20上方",
         "指数位于MA60上方",
-        "MACD结构偏弱",
+        "MACD结构偏强",
         "RSI处于偏强但未过热区间"
       ],
       "scenario_probability": {
@@ -142,38 +142,24 @@
         "effective_sample_size": 119.8,
         "method": "历史相似状态加权频率",
         "confidence": "较高",
-        "average_distance": 0.31,
+        "average_distance": 0.345,
         "direction_threshold_pct": 3.0,
-        "up_pct": 12,
-        "sideways_pct": 58,
-        "down_pct": 30,
+        "up_pct": 11,
+        "sideways_pct": 60,
+        "down_pct": 29,
         "path_label": "震荡偏弱",
-        "average_return_pct": -0.79,
-        "median_return_pct": -0.77,
+        "average_return_pct": -0.83,
+        "median_return_pct": -0.87,
         "events": {
-          "above_ma20_pct": 81,
-          "above_ma60_pct": 85,
-          "break_low20_pct": 58,
-          "break_high20_pct": 39
+          "above_ma20_pct": 90,
+          "above_ma60_pct": 90,
+          "break_low20_pct": 44,
+          "break_high20_pct": 56
         },
         "strategy_role": "observation_only",
         "note": "该模块不参与估值、定投金额或卖出判断。"
       },
       "history": [
-        {
-          "date": "2025-12-17",
-          "open": 2955.47,
-          "high": 3005.87,
-          "low": 2948.74,
-          "close": 2991.68,
-          "ma5": 2981.04,
-          "ma20": 2980.97,
-          "ma60": 2994.17,
-          "ma200": 2817.45,
-          "boll_upper": 3017.27,
-          "boll_mid": 2980.97,
-          "boll_lower": 2944.66
-        },
         {
           "date": "2025-12-18",
           "open": 2983.77,
@@ -3687,6 +3673,20 @@
           "boll_upper": 2842.28,
           "boll_mid": 2787.85,
           "boll_lower": 2733.43
+        },
+        {
+          "date": "2026-12-31",
+          "open": 2790.93,
+          "high": 2821.58,
+          "low": 2784.34,
+          "close": 2817.38,
+          "ma5": 2773.9,
+          "ma20": 2787.1,
+          "ma60": 2782.38,
+          "ma200": 2876.96,
+          "boll_upper": 2839.41,
+          "boll_mid": 2787.1,
+          "boll_lower": 2734.79
         }
       ],
       "valuation": {
@@ -3697,9 +3697,9 @@
         "core_decision_enabled": false,
         "confidence": "较低",
         "pe_reliability": "正常",
-        "pe": 11.47,
+        "pe": 11.57,
         "pe_percentile_10y": 0.0,
-        "earnings_yield_pct": 8.71,
+        "earnings_yield_pct": 8.65,
         "dividend_yield_pct": null,
         "risk_free_yield_pct": null,
         "earnings_yield_to_bond": null,
@@ -3724,9 +3724,9 @@
         "source_quality": "official",
         "proxy_pe": null,
         "reasons": [
-          "当前可比口径PE约为 11.47",
+          "当前可比口径PE约为 11.57",
           "当前PE位于近10年/可用历史约 0.0% 分位",
-          "对应盈利收益率约 8.71%"
+          "对应盈利收益率约 8.65%"
         ],
         "notes": [
           "SSE官方月报PE基于上一年度年报并剔除亏损公司，不等同于严格PE-TTM。",
@@ -3748,7 +3748,7 @@
         },
         "components": [
           "近20日价格变化有限",
-          "波动率位于近3年约3%分位，市场较平静"
+          "波动率位于近3年约6%分位，市场较平静"
         ],
         "summary": "该模块只描述短期风险偏好，不参与估值和定投决策。",
         "note": "上证50暂无与VIX/VXN完全对应的单一官方情绪指标，因此使用价格动量与波动状态描述风险环境。"
@@ -3757,9 +3757,9 @@
       "allocation_state": "明显低估",
       "allocation_action_label": "增强定投",
       "allocation_reasons": [
-        "当前可比口径PE约为 11.47",
+        "当前可比口径PE约为 11.57",
         "当前PE位于近10年/可用历史约 0.0% 分位",
-        "对应盈利收益率约 8.71%"
+        "对应盈利收益率约 8.65%"
       ],
       "strategy_basis": {
         "core": "valuation",
